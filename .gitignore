@@ -1,0 +1,67 @@
+# Unreal Engine 5 .gitignore
+
+# Visual Studio / Rider
+.vs/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+.idea/
+*.DotSettings.user
+
+# Compiled Binaries
+Binaries/
+Intermediate/
+
+# Build Data
+Build/
+
+# Generated Config Files - Keep DefaultX.ini, ignore saved configs
+Saved/
+
+# Derived Data Cache
+DerivedDataCache/
+
+# Autosaves
+**/Autosaves/
+
+# Crash Reports
+CrashReportClient.ini
+
+# Local user settings
+*.xcworkspace
+*.xcuserdata
+
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Packed content
+*.pak
+
+# Compiled shaders
+*.shaderbin
+
+# Star content cache
+StarContentCache/
+
+# Automation Tool
+Engine/Programs/AutomationTool/Saved/
+
+# Swap/temp files
+*.swp
+*~
+
+# Ignore content not for redistribution
+/Content/Marketplace/
+
+# Local plugin builds
+Plugins/**/Binaries/
+Plugins/**/Intermediate/
